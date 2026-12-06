@@ -282,7 +282,7 @@ read as one page rather than thirteen stickers.
 
 ## What was cut, and what we would do with more time
 
-Beyond the ten dated exclusions in the footer, a longer list of
+Beyond the twelve dated exclusions in the footer, a longer list of
 candidates was cut for ordinary editorial reasons: stories that
 duplicated a stronger one from the same place, stories whose
 only source was an aggregator rewriting someone else, stories

@@ -36,13 +36,19 @@ the end — they are printed in the image's footer and kept out of the 48.
    lead with this story; it was missing from the live entry). It takes
    the lead slot from the Gambia count (now story 7).
 
-3. **GLOBAL MARKETS — Bitcoin slides to ~$43,300 after $4B capitulation**
+3. **GLOBAL MARKETS — Bitcoin slides to $43,164 after $4B capitulation**
    (MARKETS · REPORTED · Coinotag · Finnhub)
    Coinotag published 2026-12-06T00:13Z ("Falls 25% Weekly After Record $4B
    Capitulation Day", ~$43,311). Finnhub latest price 2026-12-06 01:13:51
    UTC: $43,163.6, −3.05% on the day (day range $40,833–$45,428). The crash
    itself was 4–5 Dec (see DATE CHECK); the 6 Dec story is the slide
-   continuing to ~$43k.
+   continuing to ~$43k. The page shows one price — the timestamped
+   $43,164 (01:13 UTC) — in the standfirst, headline, numbers strip and
+   scene (unified in the 6 Dec 14:17 WIB pass; the earlier
+   ~$43,300/$43,000 roundings read as three different prices). The UTC
+   timeline carries the 00:13 first-report time without a price ("Bitcoin
+   slides"), so no slot pairs the 00:13 report with the 01:13 price
+   (corrected in the 6 Dec 15:02 WIB pass).
 
 4. **WASHINGTON, USA — Democrats tie funding deal to Iran war limits**
    (N. AMERICA · REPORTED · ASEAN NOW)
@@ -120,10 +126,10 @@ the end — they are printed in the image's footer and kept out of the 48.
 
 ## Briefs (14–48)
 
-14. WELLINGTON — Labour holds both recount seats (Stuff, OCEANIA).
+14. WELLINGTON — Labour holds recount seats (Stuff, OCEANIA).
     "News Briefing: 6 December 2026", published 2026-12-05T19:04:25Z =
     Dec 6 NZ time. Wairarapa kept by 71 votes, Hamilton East by 189.
-15. PORT MORESBY — Marape: NZ a steady partner (PNG Hauslain, OCEANIA).
+15. PORT MORESBY — Marape: NZ firm partner (PNG Hauslain, OCEANIA).
     Published 2026-12-06T10:34:30+10:00.
 16. MANILA — Duterte ran Davao police: ICC (Manila Times, S.E. ASIA).
     "December 6, 2026" listing, crawled 2026-12-06 01:20 UTC.
@@ -131,23 +137,23 @@ the end — they are printed in the image's footer and kept out of the 48.
     "December 6, 2026" listing.
 18. MANILA — Petition vs DOJ findings (Manila Times, S.E. ASIA).
     "December 6, 2026" listing (Teodoro DOJ findings).
-19. MANILA — Ceres Bus sees 2027 growth (Manila Times, S.E. ASIA).
+19. MANILA — Ceres Bus eyes 2027 growth (Manila Times, S.E. ASIA).
     By Franco Jose C. Baroña, December 6, 2026.
-20. HAPUR — AIMIM calls Dec 6 a dark day (Indian Econ. Observer, S. ASIA).
+20. HAPUR — AIMIM: Dec 6 dark day (Indian Econ. Observer, S. ASIA).
     Hapur (Uttar Pradesh) December 6 dateline; Babri Masjid demolition
     anniversary remarks.
-21. INDIA — Andhra into maiden SMAT final (Daily Jagran, S. ASIA).
+21. INDIA — Andhra in maiden SMAT final (Daily Jagran, S. ASIA).
     "Today's School Assembly News Headline December 6, 2026" sports list:
     Andhra into maiden Syed Mushtaq Ali Trophy final vs Baroda on Sunday.
 22. ZHUHAI — PLA Navy ships for airshow (China Daily Brief, E. ASIA).
     "Dec 6, 2026" archive listing.
-23. NANJING — City expands AI integration (China Daily Brief, E. ASIA).
+23. NANJING — City widens AI integration (China Daily Brief, E. ASIA).
     "Dec 6, 2026" archive listing.
 24. SYDNEY — Greens to challenge PM in 2028 (SMH, OCEANIA).
     "December 6, 2026 — 6:00am" via EuropeSays.
-25. SYDNEY — PM: Bondi anniversary difficult (Reuters, OCEANIA).
+25. SYDNEY — PM: Bondi anniversary hard (Reuters, OCEANIA).
     "SYDNEY, Dec 6 (Reuters)", published 2026-12-06T00:12:13Z.
-26. NAROOMA — Surfer missing after shark attack (AFP, OCEANIA).
+26. NAROOMA — Surfer missing in shark attack (AFP, OCEANIA).
     AFP "Sydney, Dec 6, 2026" via NAMPA / RedHot Singapore. Attack ~7:45am
     Dec 6 local off Narooma, NSW; human remains found during the search.
     (Pictured panel in the submitted entry; moved to a brief in the 6 Dec
@@ -157,11 +163,11 @@ the end — they are printed in the image's footer and kept out of the 48.
 27. GENEVA — Bosphorus delays lift oil costs (Ports Europe, WORLD).
     Dateline "Geneva, Switzerland (Ports Europe) December 6, 2026";
     published 2026-12-05T23:10:00Z = 00:10 Dec 6 CET. Reuters calculations.
-28. BRUSSELS — Nine EU states seek $13.1B loans (Defense Post, EUROPE).
+28. BRUSSELS — 9 EU states seek $13.1B loans (Defense Post, EUROPE).
     Published 2026-12-06T00:36:12Z (europesays / The Defense Post).
 29. SKIVE — Clean Planet buys plastic plant (Hub-4, EUROPE).
     Published 2026-12-06 00:00:00 (waste-plastic plant, Skive, Denmark).
-30. DOHA — Doha Forum day 2: trust in governance (QNA, M. EAST).
+30. DOHA — Doha Forum day 2: trust (QNA, M. EAST).
     Fana News (QNA) dateline "Doha, December 06", published
     2026-12-05T22:30:30Z = 01:30 Dec 6 Qatar time. Second day of the 24th
     Doha Forum; panel on redefining trust in governance. (Pictured panel
@@ -172,27 +178,27 @@ the end — they are printed in the image's footer and kept out of the 48.
 31. SANAA — Coalition says it hit 2 launchers (tafs.uz, M. EAST).
     Published 2026-12-06T01:35:41+05:00. Strikes were 5 Dec; this specific
     launcher claim first reported 6 Dec.
-32. BEIRUT — Hezbollah protests continue (Earth Daily Record, M. EAST).
+32. BEIRUT — Hezbollah protests go on (Earth Daily Record, M. EAST).
     Published 2026-12-06T00:20:05Z; reports Saturday demonstrations
     continuing into Sunday.
-33. RIYADH — GCC condemns Farasan port attack (SPA, M. EAST).
+33. RIYADH — GCC condemns Farasan attack (SPA, M. EAST).
     "Riyadh, December 06, 2026, SPA" — condemnation dated 6 Dec of the
     5 Dec attack.
 34. MOGADISHU — Speaker bars 12 MPs (FTL Somalia, AFRICA).
     Published 2026-12-06T00:17:01Z; suspension takes effect December 6
     after a chaotic 5 Dec session.
-35. ABU DHABI — F2 title decider: Dunne leads by 2 (RacingNews365, M. EAST).
+35. ABU DHABI — F2 decider: Dunne leads by 2 (RacingNews365, M. EAST).
     Feature Race Sun 6 Dec 13:15 local (09:15 UTC); Dunne leads Tsolov by
     2 pts after the 5 Dec sprint penalty adjustment.
-36. LONDON — North London derby today (NBC Sports, EUROPE).
+36. LONDON — North London derby (NBC Sports, EUROPE).
     Spurs v Arsenal, Sun 6 Dec 16:30 GMT, Tottenham Hotspur Stadium.
-37. NEWCASTLE — Tyne-Wear derby today (FootballGroundGuide, EUROPE).
+37. NEWCASTLE — Tyne-Wear derby (FootballGroundGuide, EUROPE).
     Newcastle v Sunderland, Sun 6 Dec 14:00 GMT, St James' Park.
-38. LIVERPOOL — Everton v Fulham today (NBC Sports, EUROPE).
+38. LIVERPOOL — Everton v Fulham (NBC Sports, EUROPE).
     Sun 6 Dec 14:00 GMT, Hill Dickinson Stadium.
-39. PITTSBURGH — NFL: Texans at Steelers tonight (Yardbarker, N. AMERICA).
+39. PITTSBURGH — NFL: Texans at Steelers (Yardbarker, N. AMERICA).
     Sunday Night Football, Sun 6 Dec 20:20 ET, Acrisure Stadium, NBC.
-40. USA — NFL Week 13: 12 Sunday games (NFLSchedules, N. AMERICA).
+40. USA — NFL Week 13: 12 games (NFLSchedules, N. AMERICA).
     Sun 6 Dec from 13:00 ET (11 daytime games + SNF above).
 41. DETROIT — NBA Cup: Celtics at Pistons (Sportradar, N. AMERICA).
     Sun 6 Dec 00:30 UTC (19:30 ET 5 Dec), live Pistons 36-29 Celtics Q2 at
@@ -208,7 +214,7 @@ the end — they are printed in the image's footer and kept out of the 48.
     SPC Enhanced (3/5) risk for Sun 6 Dec (Tennessee Valley, Southeast,
     S Ohio Valley): tornadoes, damaging wind, hail, flash flooding.
     Forecast issued 5 Dec for 6 Dec.
-46. COLORADO — Winter storm snow tapers Sunday (NWS, N. AMERICA).
+46. COLORADO — Winter storm snow tapers (NWS, N. AMERICA).
     Winter Storm Warnings Dec 5–6; 4–10" Palmer Divide, gusts 40–55 mph,
     tapering Sun afternoon 6 Dec.
 47. FLORIDA — Record Dec heat, fog, storms (NWS, N. AMERICA).
