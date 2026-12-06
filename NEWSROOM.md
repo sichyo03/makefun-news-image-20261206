@@ -93,7 +93,7 @@ In practice each story was checked three ways:
 ## Why the biggest stories are not on the page
 
 The DATE CHECK footer is the most argued-over part of this page,
-so it deserves a plain explanation. Ten stories were kept out,
+so it deserves a plain explanation. Twelve stories were kept out,
 and several of them are bigger than stories that stayed in. That
 is deliberate, and it is the point.
 
@@ -163,7 +163,7 @@ First, it had to be drawable without a photograph. Everything on
 this page is drawn with shapes and text — no photos, no network —
 so a story needed a scene that survives being reduced to a
 silhouette: a mine under a ridge, a ballot drum, a falling price
-line, a shark fin, a rocket on a pad. Stories that are pure
+line, an island ballot box, a rocket on a pad. Stories that are pure
 process — a negotiation, a court filing, a report — usually went
 to the briefs, where a line of text serves them better than a
 forced illustration.
@@ -177,9 +177,11 @@ belong in the top half of the page.
 
 Third, the thirteen together had to spread across the map. The
 final set touches South Asia, Africa, global markets, North
-America, the Middle East twice over, Europe, East Asia twice,
-South America, Oceania and science. No region gets two of the
-three leads, and no continent is missing from the pictured tier.
+America, the Middle East three times over, Europe, East Asia
+twice, South America and science. No region gets two of the
+three leads; Oceania is carried by five briefs, its one pictured
+candidate (a fatal shark attack) having yielded its panel to a
+national election on consequence.
 
 Fourth, each pictured story had to be explainable in two lines
 under its headline, plus — for the leads — one line on why it

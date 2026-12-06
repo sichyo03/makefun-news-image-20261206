@@ -4,7 +4,7 @@
 // (news-image-20261206): one 1024x1024 front page summing up the
 // world's news first reported on Sunday 6 December 2026 — 48
 // date-verified stories (13 pictured scenes + 35 briefs), a world
-// map with 13 numbered pins, a day-at-a-glance timeline, and a
+// map with 12 numbered pins (story 3 is global), a day-at-a-glance timeline, and a
 // DATE CHECK footer naming the misdated stories kept out.
 //
 // The front page is drawn ahead of time by draw_frontpage.py

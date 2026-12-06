@@ -20,12 +20,21 @@ the end — they are printed in the image's footer and kept out of the 48.
    evacuated; Barrick suspended all operations. The 6 Dec angle is the
    outcome + halt, not the attack itself (5 Dec).
 
-2. **BANJUL, THE GAMBIA — Gambia counts: Barrow leads early tallies**
-   (AFRICA · ONGOING · The Standard)
-   Polls closed Sat 5 Dec; counting ran into Sunday. Tallies as of
-   00:37 GMT 6 Dec: 7.54% reporting, Barrow 38.15%, Darboe 26.56%,
-   Bensouda 24.51%. Final results expected Sunday night. The count is the
-   6 Dec story; voting itself was 5 Dec.
+2. **JERUSALEM, ISRAEL — Eisenkot races midnight deadline to form a government**
+   (M. EAST · ONGOING · Al Jazeera · Times of Israel)
+   Gadi Eisenkot's 28-day mandate from President Isaac Herzog (given
+   8 Nov after the 27 Oct election left no majority: Netanyahu bloc 53,
+   Eisenkot bloc 48, Arab-led parties 19; 61 of 120 needed) expires at
+   midnight Sun 6 Dec. Israeli media reported Sat 5 Dec that he plans to
+   tell Herzog he has formed a government before expiry, without seeking
+   the 14-day extension, and to take it to a Knesset vote the following
+   week even without a majority (Al Jazeera explainer "December 6
+   deadline looms for Israel's government", crawled 6 Dec; Times of
+   Israel / Haaretz coverage latest 5 Dec 23:56 UTC). The 6 Dec story is
+   deadline day itself — worded "races midnight deadline", ONGOING.
+   Added in the 6 Dec 09:02 WIB improvement pass (scan: top-10 titles
+   lead with this story; it was missing from the live entry). It takes
+   the lead slot from the Gambia count (now story 7).
 
 3. **GLOBAL MARKETS — Bitcoin slides to ~$43,300 after $4B capitulation**
    (MARKETS · REPORTED · Coinotag · Finnhub)
@@ -56,11 +65,16 @@ the end — they are printed in the image's footer and kept out of the 48.
    transcript) distinct from the 5 Dec 600,000-troops estimate. Speech was
    Sat 5 Dec in Doha, first reported 6 Dec.
 
-7. **DOHA — Doha Forum day 2: trust in governance**
-   (M. EAST · REPORTED · QNA)
-   Fana News (QNA) dateline "Doha, December 06", published
-   2026-12-05T22:30:30Z = 01:30 Dec 6 Qatar time. Second day of the 24th
-   Doha Forum; panel on redefining trust in governance.
+7. **BANJUL, THE GAMBIA — Gambia counts: Barrow leads early tallies**
+   (AFRICA · ONGOING · The Standard)
+   Polls closed Sat 5 Dec; counting ran into Sunday. Tallies as of
+   00:37 GMT 6 Dec: 7.54% reporting, Barrow 38.15%, Darboe 26.56%,
+   Bensouda 24.51%. Final results expected Sunday night. The count is the
+   6 Dec story; voting itself was 5 Dec. (Lead in the submitted entry;
+   demoted to a panel in the 6 Dec improvement pass when the Eisenkot
+   deadline took the lead slot — 7.5% counted reads as unfinished next
+   to a midnight government deadline. Doha Forum day 2, formerly this
+   panel, moves to brief 30.)
 
 8. **DAKAR, SENEGAL — IMF lent $1.8B on hidden-debt books**
    (AFRICA · REPORTED · Today News Africa)
@@ -84,10 +98,20 @@ the end — they are printed in the image's footer and kept out of the 48.
     a third La Paz meeting failed; Decree 5716 not up for discussion. The
     strike began 30 Nov; day seven is the 6 Dec development.
 
-12. **NAROOMA, AUSTRALIA — Surfer missing after shark attack**
-    (OCEANIA · REPORTED · AFP)
-    AFP "Sydney, Dec 6, 2026" via NAMPA / RedHot Singapore. Attack ~7:45am
-    Dec 6 local off Narooma, NSW; human remains found during the search.
+12. **NICOSIA, CYPRUS — Turkish Cypriots vote in snap election**
+    (M. EAST · ONGOING · Anadolu · CNA)
+    Early parliamentary + local elections Sun 6 Dec 2026, polls 08:00–18:00
+    at 998 ballot boxes in six districts; 227,642 registered voters elect
+    the 50-seat Assembly of the Republic (400 candidates, 8 parties + 7
+    independents, 5% threshold, 26 for a majority) plus 18 mayors and
+    councils — the first time parliamentary and local votes share one day
+    (TRNC Supreme Election Board via Anadolu Agency / Hürriyet Daily News;
+    figures compiled by Cyprus News Agency; Wikipedia "2026 Northern
+    Cypriot parliamentary election", crawled 6 Dec). Previews ran 5 Dec;
+    the vote itself is the 6 Dec event, worded "vote in snap election",
+    ONGOING. Added in the 6 Dec 09:47 WIB improvement pass (scan: a
+    canonical top-10 story missing from the page; the Narooma shark
+    attack, formerly this panel, moves to brief 26).
 
 13. **VANDENBERG — Falcon 9 to launch 32 OneWeb satellites**
     (SCIENCE · ONGOING · Space Calendar)
@@ -123,19 +147,28 @@ the end — they are printed in the image's footer and kept out of the 48.
     "December 6, 2026 — 6:00am" via EuropeSays.
 25. SYDNEY — PM: Bondi anniversary difficult (Reuters, OCEANIA).
     "SYDNEY, Dec 6 (Reuters)", published 2026-12-06T00:12:13Z.
-26. GENEVA — Bosphorus delays lift oil costs (Ports Europe, WORLD).
+26. NAROOMA — Surfer missing after shark attack (AFP, OCEANIA).
+    AFP "Sydney, Dec 6, 2026" via NAMPA / RedHot Singapore. Attack ~7:45am
+    Dec 6 local off Narooma, NSW; human remains found during the search.
+    (Pictured panel in the submitted entry; moved to a brief in the 6 Dec
+    09:47 WIB improvement pass when the Cyprus snap election took the
+    panel slot — a national vote outranks a human-interest story on
+    consequence.)
+27. GENEVA — Bosphorus delays lift oil costs (Ports Europe, WORLD).
     Dateline "Geneva, Switzerland (Ports Europe) December 6, 2026";
     published 2026-12-05T23:10:00Z = 00:10 Dec 6 CET. Reuters calculations.
-27. BRUSSELS — Nine EU states seek $13.1B loans (Defense Post, EUROPE).
+28. BRUSSELS — Nine EU states seek $13.1B loans (Defense Post, EUROPE).
     Published 2026-12-06T00:36:12Z (europesays / The Defense Post).
-28. SKIVE — Clean Planet buys plastic plant (Hub-4, EUROPE).
+29. SKIVE — Clean Planet buys plastic plant (Hub-4, EUROPE).
     Published 2026-12-06 00:00:00 (waste-plastic plant, Skive, Denmark).
-29. ANTWERP — EU imports Russian ammonia (Germany Eye, EUROPE).
-    Listed "December 6, 2026 • 02:20 AM". Aggregator timestamp; the
-    underlying tanker docking was 5 Oct — a 6 Dec publication, not a new
-    event. Kept as a brief with that caveat.
-30. BERLIN — Tax take to hit €1tn in 2027 (Germany Eye, EUROPE).
-    Listed "December 6, 2026 • 02:20 AM" (same aggregator batch as #29).
+30. DOHA — Doha Forum day 2: trust in governance (QNA, M. EAST).
+    Fana News (QNA) dateline "Doha, December 06", published
+    2026-12-05T22:30:30Z = 01:30 Dec 6 Qatar time. Second day of the 24th
+    Doha Forum; panel on redefining trust in governance. (Pictured panel
+    in the submitted entry; moved to a brief in the 6 Dec improvement
+    pass. It replaces the Antwerp Russian-ammonia brief — a 6 Dec
+    aggregator timestamp on a 5 Oct docking, the weakest date claim on
+    the page — which was cut.)
 31. SANAA — Coalition says it hit 2 launchers (tafs.uz, M. EAST).
     Published 2026-12-06T01:35:41+05:00. Strikes were 5 Dec; this specific
     launcher claim first reported 6 Dec.
@@ -217,6 +250,17 @@ Printed in the image footer. Each of these is a big story a careless
 - **Houthi hits Farasan pier — 5 Dec.** Reuters CAIRO/DUBAI, Dec 5;
   missile/drone intercepts and the Farasan pier hit were 5 Dec. (The GCC
   condemnation dated 6 Dec is brief 33.)
+- **Zaporizhzhia IAEA truce — took effect 5 Dec.** Ninth ceasefire took
+  effect Sat 5 Dec 06:00 for repair of the Ferosplavna-1 line; IAEA
+  Update 378 of 5 Dec (verified in the 6 Dec 10:32 WIB improvement pass).
+  Added to the printed footer in the 6 Dec 12:47 WIB pass: a canonical
+  story on rival pages, named here with its real date instead of being
+  shown as 6 Dec news.
+- **Iran five tankers ablaze, Hormuz — 5 Dec.** Iran's claim of five
+  tankers on fire east of Hormuz was first reported 5 Dec (research
+  exclusions list). Added to the printed footer in the 6 Dec 12:47 WIB
+  pass: rival titles lead with this story as 6 Dec news; it is named
+  here with its real date instead.
 
 Other verified exclusions found during research (not printed, for space):
 Sudan drone strikes killing 7 in Blue Nile / UN guesthouse hit in Nyala
@@ -227,8 +271,7 @@ Taiwan local elections certified (4 Dec); Indonesia Prabowo kill-plot claim
 (30 Nov / 1 Dec); South Korea court strikes foreign political ban (26 Nov);
 Hanwha SAR satellite contract (4 Dec); Henna UNESCO listing (3 Dec);
 South Korea–Mercosur FTA talks (5 Dec); KOSPI/Nikkei AI selloff (4 Dec
-close); China satellite weapon test (5 Dec, test in October); Iran 5
-tankers on fire east of Hormuz (5 Dec); Nvidia SEC filing delay (4 Dec);
+close); China satellite weapon test (5 Dec, test in October); Nvidia SEC filing delay (4 Dec);
 Wall Street 23/5 trading (first reported 4 Dec; trading starts 6 Dec
 21:00 ET); Sara Duterte impeachment testimony (4 Dec); Australia bushfire /
 heatwave warning (5 Dec); Kim Jong Un state visit to China (1–3 Dec);
@@ -249,15 +292,29 @@ protests are brief 32).
 
 ## Borderline calls (kept, with honest wording)
 
-- Story 2 (Gambia): voting 5 Dec, count reported into 6 Dec — worded as
+- Story 2 (Eisenkot): mandate given 8 Nov, talks reported through 5 Dec;
+  the expiry at midnight Sun 6 Dec is the 6 Dec event — worded "races
+  midnight deadline", ONGOING. No outcome is claimed.
+- Story 7 (Gambia): voting 5 Dec, count reported into 6 Dec — worded as
   "counts", ONGOING.
 - Story 4 (US shutdown): AP wire 5 Dec US time, Asia-dated 6 Dec version
   used — badged REPORTED.
 - Story 11 (Bolivia): strike since 30 Nov; the 6 Dec update (day 7, third
   meeting failed) is the new development — ONGOING.
-- Brief 29 (Russian ammonia): 6 Dec aggregator publication of a 5 Oct
-  docking — kept as a brief, caveat noted here.
+- Brief 30 (Doha Forum): day-2 panel reported 01:30 Dec 6 Qatar time —
+  kept as a brief after demotion from the pictured tier.
+- Cut in the 6 Dec improvement pass: Antwerp "EU imports Russian
+  ammonia" (Germany Eye) — 6 Dec aggregator publication of a 5 Oct
+  docking; weakest date claim on the page, replaced by brief 30 above.
 - Brief 48 (Kyiv cuts): announced 5 Dec evening, in force 6 Dec — worded
   "in force".
 - Sports briefs 35–44 and story 5: scheduled/live events on 6 Dec
   (previews published earlier are not used as the story; the event is).
+- Story 12 (Cyprus): previews published 5 Dec; polls open Sun 6 Dec
+  08:00–18:00 — the vote is the 6 Dec event (same treatment as the
+  sports events above), worded "vote in snap election", ONGOING. No
+  result is claimed.
+- Cut in the 6 Dec 09:47 WIB improvement pass: Berlin "Tax take to hit
+  €1tn in 2027" (Germany Eye) — a 2027 projection from an aggregator
+  batch, the weakest news value among the briefs; replaced by brief 26
+  (Narooma, demoted from the pictured tier).
